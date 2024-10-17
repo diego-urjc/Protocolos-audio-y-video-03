@@ -5,7 +5,10 @@ async def hello():
     await asyncio.sleep(1)
     print('... mundo!')
 
-async def main():
-    await asyncio.gather(hello(), hello(), hello())
+co_h1 = hello()
+co_h2 = hello()
+co_h3 = hello()
 
-asyncio.run(main())
+asyncio.run(co_h1)
+asyncio.run(co_h2)
+asyncio.run(co_h3)
