@@ -1,6 +1,13 @@
 import asyncio
 
+"""Crea una corrutina (main()), que a su vez crea otras tres
+(todas a partir de hello()), y queda esperando a que terminen.
+La corrutina hello() además maneja una variable global que utiliza
+para mantener identificadores únicos para cada corrutina.
+"""
+
 counter = 1
+
 async def hello():
     global counter
     my_counter = counter
@@ -8,10 +15,15 @@ async def hello():
     print('¡Hola ...')
     await asyncio.sleep(1)
     print('... mundo!')
-    return(f"Yo era hello {my_counter}")
+    return(f"Yo era hello {my_counter}, y el contador vale {counter}.")
 
 async def main():
-    result = await asyncio.gather(hello(), hello(), hello())
+    co_hello1 = hello()
+    co_hello2 = hello()
+    co_hello3 = hello()
+    result = await asyncio.gather(co_hello1, co_hello2, co_hello3)
     print(result)
+    return "Las corrutinas hello() me han dicho: " + str(result)
 
-asyncio.run(main())
+result = asyncio.run(main())
+print(result)
