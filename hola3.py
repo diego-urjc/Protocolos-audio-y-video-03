@@ -8,6 +8,7 @@ para mantener identificadores únicos para cada corrutina.
 
 counter = 1
 
+
 async def hello():
     global counter
     my_counter = counter
@@ -15,7 +16,8 @@ async def hello():
     print('¡Hola ...')
     await asyncio.sleep(1)
     print('... mundo!')
-    return(f"Yo era hello {my_counter}, y el contador vale {counter}.")
+    return (f"Yo era hello {my_counter}, y el contador vale {counter}.")
+
 
 async def main():
     co_hello1 = hello()
@@ -25,5 +27,8 @@ async def main():
     print(result)
     return "Las corrutinas hello() me han dicho: " + str(result)
 
-result = asyncio.run(main())
-print(result)
+
+if __name__ == "__main__":
+    # Comienza la ejecución asíncrona con una corrutina, main()
+    result = asyncio.run(main())
+    print(result)

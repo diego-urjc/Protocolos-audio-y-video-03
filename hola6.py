@@ -1,5 +1,5 @@
 """
-Normalmente no creo las corrutinas y luego las ejecuto
+Normalmente no creo las corrutinas y luego las ejecuto,
 o me quedo esperando por ellas, sino que lo hago todo
 de una vez.
 """
@@ -35,12 +35,10 @@ async def hello(id):
 
 
 async def main():
-    # co_hello1 = hello(1)
-    # co_hello2 = hello(2)
-    # co_hello3 = hello(3)
-    # result = await asyncio.gather(co_hello1, co_hello2, co_hello3)
     result = await asyncio.gather(hello(1), hello(2), hello(3))
     print(result)
 
 
-asyncio.run(main())
+if __name__ == "__main__":
+    # Comienza la ejecución asíncrona con una corrutina, main()
+    asyncio.run(main())

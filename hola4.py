@@ -22,4 +22,6 @@ async def main():
     print(result)
 
 
-asyncio.run(main())
+if __name__ == "__main__":
+    # Comienza la ejecución asíncrona con una corrutina, main()
+    asyncio.run(main())

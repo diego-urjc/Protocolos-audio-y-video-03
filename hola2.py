@@ -22,8 +22,10 @@ async def hello():
     print("Other me dijo: ", resultado)
     return ("Yo era hello")
 
+def main():
+    co_hello = hello()
+    resultado = asyncio.run(co_hello)
+    print(resultado)
 
-co_hello = hello()
-
-resultado = asyncio.run(co_hello)
-print(resultado)
+if __name__ == "__main__":
+    main()
