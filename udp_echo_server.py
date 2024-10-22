@@ -1,34 +1,62 @@
+"""
+Ejemplo de servidor UDP, usando asyncio
+"""
+
 import asyncio
 
 
 class EchoServerProtocol:
+    """Clase para implementar un servidor UDP.
+
+    Tiene que proporcionar las siguientes funciones:
+    * connection_made(), que se llamará cuando se "conecta"
+        (el socket que usa queda configurado). Devuelve un objeto
+        de tipo `transport`, que se puede usar para enviar mensajes.
+    * datagram_received(), que se llamará cuando se recibe un mensaje.
+        Recibe como parámetros el mensaje y la dirección del emisor.
+    """
+
     def connection_made(self, transport):
+        print("Servidor listo")
         self.transport = transport
 
     def datagram_received(self, data, addr):
         message = data.decode()
-        print('Received %r from %s' % (message, addr))
-        print('Send %r to %s' % (message, addr))
+        print(f"Recibido de {addr}: {message}")
+        print(f"Enviando a {addr}: {message}")
         self.transport.sendto(data, addr)
 
 
-async def main():
-    print("Starting UDP server")
+def udp_endpoint():
+    """Función que crea un servidor UDP, y lo devuelve. """
+    endpoint = EchoServerProtocol()
+    return endpoint
 
-    # Get a reference to the event loop as we plan to use
-    # low-level APIs.
+
+async def main():
+    print("Comenzando...")
+    # Necesitamos una referencia al gestor de eventos (event loop)
+    # para poder crear luego un servidor UDO usándolo.
     loop = asyncio.get_running_loop()
 
-    # One protocol instance will be created to serve all
-    # client requests.
-    transport, protocol = await loop.create_datagram_endpoint(
-        lambda: EchoServerProtocol(),
+    # Corrutina que va a crear un servidor UDP
+    co_server = loop.create_datagram_endpoint(
+        udp_endpoint,
         local_addr=('127.0.0.1', 9999))
+    print("Corrutina para el servidor creada, vamos a esperarla...")
+    transport, protocol = await co_server
 
-    try:
-        await asyncio.sleep(3600)  # Serve for 1 hour.
-    finally:
-        transport.close()
+    # Necesitamos algo para que no termine el programa principal,
+    # con lo que terminaría también el servidor. Como no tenemos nada
+    # que hacer, simplemente quedamos esperando.
+    print("El programa principal va a quedarse esperando...")
+    await asyncio.sleep(3600)  # Serve for 1 hour.
+
+    # Si hay alguna excepción, cerramos el socket
+    print("Cerrando el socket")
+    transport.close()
 
 
-asyncio.run(main())
+if __name__ == "__main__":
+    # Comienza la ejecución asíncrona con una corrutina, main()
+    asyncio.run(main())
