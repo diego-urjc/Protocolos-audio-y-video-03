@@ -1,4 +1,4 @@
-# p6-asyncio
+# 03 AsyncIO
 
 Repositorio de plantilla para la minipráctica 3 (AsyncIO) de PTAVI.
 
