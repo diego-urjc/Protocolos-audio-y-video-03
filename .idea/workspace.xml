@@ -4,9 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="eb1e60f8-b9d5-4059-85c6-44c899f17e0b" name="Changes" comment="Ejercicio 5">
-      <change afterPath="$PROJECT_DIR$/hola_loop.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/hola3.py" beforeDir="false" afterPath="$PROJECT_DIR$/hola3.py" afterDir="false" />
+    <list default="true" id="eb1e60f8-b9d5-4059-85c6-44c899f17e0b" name="Changes" comment="Ejercicio 6">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -49,6 +48,8 @@
     "Python.hola6.executor": "Run",
     "Python.hola7.executor": "Run",
     "Python.pruebas.executor": "Run",
+    "Python.udp_echo_client.executor": "Run",
+    "Python.udp_echo_server.executor": "Run",
     "RunOnceActivity.CodyProjectSettingsMigration": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "com.codeium.enabled": "true",
@@ -120,7 +121,15 @@
       <option name="project" value="LOCAL" />
       <updated>1730318218112</updated>
     </task>
-    <option name="localTasksCounter" value="7" />
+    <task id="LOCAL-00007" summary="Ejercicio 6">
+      <option name="closed" value="true" />
+      <created>1730318667727</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1730318667727</updated>
+    </task>
+    <option name="localTasksCounter" value="8" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -137,6 +146,7 @@
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Ejercicio 4" />
     <MESSAGE value="Ejercicio 5" />
-    <option name="LAST_COMMIT_MESSAGE" value="Ejercicio 5" />
+    <MESSAGE value="Ejercicio 6" />
+    <option name="LAST_COMMIT_MESSAGE" value="Ejercicio 6" />
   </component>
 </project>
