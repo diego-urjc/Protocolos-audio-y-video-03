@@ -44,7 +44,9 @@ async def main():
     co_avisada2 = avisada('B',fut_aviso2)
     asyncio.create_task(co_avisada2)
     aviso = await fut_aviso
+    aviso2 = await fut_aviso2
     print("Main: recibido aviso =", aviso)
+    print("Main: recibido aviso =", aviso2)
     final = await task_counter
     final2 = await task_counter2
     print("Main: final =", final)
