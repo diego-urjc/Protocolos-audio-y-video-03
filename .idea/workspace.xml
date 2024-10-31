@@ -4,9 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="eb1e60f8-b9d5-4059-85c6-44c899f17e0b" name="Changes" comment="Ejercicio 7">
-      <change afterPath="$PROJECT_DIR$/sdp_answer.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/sdp_offer.py" afterDir="false" />
+    <list default="true" id="eb1e60f8-b9d5-4059-85c6-44c899f17e0b" name="Changes" comment="Ejercicio 8">
+      <change afterPath="$PROJECT_DIR$/sdpjson_answer.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/sdpjson_offer.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -36,32 +36,34 @@
     <option name="showLibraryContents" value="true" />
     <option name="showMembers" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;Python.contador1.executor&quot;: &quot;Run&quot;,
-    &quot;Python.contador2.executor&quot;: &quot;Run&quot;,
-    &quot;Python.contador3.executor&quot;: &quot;Run&quot;,
-    &quot;Python.contadores.executor&quot;: &quot;Run&quot;,
-    &quot;Python.contadores_aviso.executor&quot;: &quot;Run&quot;,
-    &quot;Python.hola1.executor&quot;: &quot;Run&quot;,
-    &quot;Python.hola3.executor&quot;: &quot;Run&quot;,
-    &quot;Python.hola4.executor&quot;: &quot;Run&quot;,
-    &quot;Python.hola5.executor&quot;: &quot;Run&quot;,
-    &quot;Python.hola6.executor&quot;: &quot;Run&quot;,
-    &quot;Python.hola7.executor&quot;: &quot;Run&quot;,
-    &quot;Python.hola_loop.executor&quot;: &quot;Run&quot;,
-    &quot;Python.pruebas.executor&quot;: &quot;Run&quot;,
-    &quot;Python.sdp_answer.executor&quot;: &quot;Run&quot;,
-    &quot;Python.sdp_offer.executor&quot;: &quot;Run&quot;,
-    &quot;Python.udp_echo_client.executor&quot;: &quot;Run&quot;,
-    &quot;Python.udp_echo_server.executor&quot;: &quot;Run&quot;,
-    &quot;RunOnceActivity.CodyProjectSettingsMigration&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;com.codeium.enabled&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;last_opened_file_path&quot;: &quot;/home/alumnos/dlucas/petavi/p6&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Python.contador1.executor": "Run",
+    "Python.contador2.executor": "Run",
+    "Python.contador3.executor": "Run",
+    "Python.contadores.executor": "Run",
+    "Python.contadores_aviso.executor": "Run",
+    "Python.hola1.executor": "Run",
+    "Python.hola3.executor": "Run",
+    "Python.hola4.executor": "Run",
+    "Python.hola5.executor": "Run",
+    "Python.hola6.executor": "Run",
+    "Python.hola7.executor": "Run",
+    "Python.hola_loop.executor": "Run",
+    "Python.pruebas.executor": "Run",
+    "Python.sdp_answer.executor": "Run",
+    "Python.sdp_offer.executor": "Run",
+    "Python.sdpjson_answer.executor": "Run",
+    "Python.sdpjson_offer.executor": "Run",
+    "Python.udp_echo_client.executor": "Run",
+    "Python.udp_echo_server.executor": "Run",
+    "RunOnceActivity.CodyProjectSettingsMigration": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "com.codeium.enabled": "true",
+    "git-widget-placeholder": "main",
+    "last_opened_file_path": "/home/alumnos/dlucas/petavi/p6"
   }
-}</component>
+}]]></component>
   <component name="RunManager">
     <configuration name="sdp_offer" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
       <option name="ENV_FILES" value="" />
@@ -190,7 +192,15 @@
       <option name="project" value="LOCAL" />
       <updated>1730319565814</updated>
     </task>
-    <option name="localTasksCounter" value="9" />
+    <task id="LOCAL-00009" summary="Ejercicio 8">
+      <option name="closed" value="true" />
+      <created>1730401746137</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1730401746137</updated>
+    </task>
+    <option name="localTasksCounter" value="10" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -209,6 +219,7 @@
     <MESSAGE value="Ejercicio 5" />
     <MESSAGE value="Ejercicio 6" />
     <MESSAGE value="Ejercicio 7" />
-    <option name="LAST_COMMIT_MESSAGE" value="Ejercicio 7" />
+    <MESSAGE value="Ejercicio 8" />
+    <option name="LAST_COMMIT_MESSAGE" value="Ejercicio 8" />
   </component>
 </project>
