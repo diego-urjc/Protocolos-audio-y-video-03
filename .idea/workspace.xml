@@ -5,6 +5,10 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="eb1e60f8-b9d5-4059-85c6-44c899f17e0b" name="Changes" comment="Ejercicio 8">
+      <change afterPath="$PROJECT_DIR$/.idea/03-asyncio-d-lucas-2021.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/sdpjson_offer-d.lucas.2021.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -52,14 +56,16 @@
     "Python.sdp_answer.executor": "Run",
     "Python.sdp_offer.executor": "Run",
     "Python.sdpjson_answer.executor": "Run",
+    "Python.sdpjson_offer-d.lucas.2021.executor": "Run",
     "Python.sdpjson_offer.executor": "Run",
     "Python.udp_echo_client.executor": "Run",
     "Python.udp_echo_server.executor": "Run",
     "RunOnceActivity.CodyProjectSettingsMigration": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "com.codeium.enabled": "true",
-    "git-widget-placeholder": "main",
-    "last_opened_file_path": "/home/alumnos/dlucas/petavi/p6"
+    "git-widget-placeholder": "nueva",
+    "last_opened_file_path": "/home/alumnos/paola/ptavi/bloque-03/03-asyncio-d-lucas-2021"
   }
 }]]></component>
   <component name="RunManager">
@@ -71,7 +77,6 @@
         <env name="PYTHONUNBUFFERED" value="1" />
       </envs>
       <option name="SDK_HOME" value="" />
-      <option name="SDK_NAME" value="Python 3.12 (PETAVI2)" />
       <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
       <option name="IS_MODULE_SDK" value="false" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
@@ -94,7 +99,6 @@
         <env name="PYTHONUNBUFFERED" value="1" />
       </envs>
       <option name="SDK_HOME" value="" />
-      <option name="SDK_NAME" value="Python 3.12 (PETAVI2)" />
       <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
       <option name="IS_MODULE_SDK" value="false" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
